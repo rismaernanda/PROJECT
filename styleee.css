@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Risma</title>
+
+    <style>
+
+        /* RESET */
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* BODY */
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* HEADER */
+        header{
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header nav ul{
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        header nav ul li{
+            display: inline;
+            margin: 0 10px;
+        }
+
+        header nav ul li a{
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* MAIN */
+        main{
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        /* SIDEBAR */
+        aside{
+            width: 30%;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .gmbrbult{
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        aside p{
+            margin: 10px 0;
+        }
+
+        button{
+            margin-top: 15px;
+            padding: 10px 15px;
+            border: none;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: #45a049;
+        }
+
+        /* CONTENT */
+        article{
+            width: 70%;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        section{
+            margin-bottom: 20px;
+        }
+
+        section h2{
+            margin-bottom: 10px;
+            color: #4CAF50;
+        }
+
+        ul{
+            padding-left: 20px;
+        }
+
+        /* FOOTER */
+        footer{
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Portofolio Risma Ernanda</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#skill">Skill</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- SIDEBAR -->
+        <aside>
+
+            <img src="profile.jpg.jpg" class="gmbrbult">
+
+            <h1>Risma Ernanda</h1>
+
+            <p>Mahasiswa Informatika</p>
+
+            <button onclick="showMessage()">Klik Saya</button>
+
+        </aside>
+
+        <!-- CONTENT -->
+        <article>
+
+            <section id="about">
+
+                <h2>Tentang Saya</h2>
+
+                <p>
+                    Saya adalah mahasiswa Informatika yang sedang belajar
+                    HTML, CSS, dan JavaScript. Saya tertarik pada dunia
+                    teknologi dan pengembangan website.
+                </p>
+
+            </section>
+
+            <section id="skill">
+
+                <h2>Skill</h2>
+
+                <ul>
+                    <li>HTML Dasar</li>
+                    <li>CSS Dasar</li>
+                    <li>JavaScript Dasar</li>
+                    <li>C++ Dasar</li>
+                </ul>
+
+            </section>
+
+            <section>
+
+                <h2>Hobi</h2>
+
+                <p>Olahraga</p>
+
+            </section>
+
+        </article>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <p>Email: rismaernanda55@gmail.com</p>
+
+        <p>Instagram: @rismaaaeeeee_</p>
+
+        <p>© 2026 Portofolio Risma</p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        function showMessage(){
+            alert("Halo, terima kasih sudah mengunjungi portofolio saya!");
+        }
+
+    </script>
+
+</body>
+</html>

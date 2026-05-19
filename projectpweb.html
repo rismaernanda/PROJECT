@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Risma Ernanda</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #333;
+        }
+
+        /* HEADER */
+
+        header{
+            background: linear-gradient(135deg,#6faaea,#3a9ee6);
+            color: white;
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        }
+
+        header h1{
+            font-size: 28px;
+        }
+
+        nav ul{
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a{
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover{
+            color: yellow;
+        }
+
+        /* HERO */
+
+        .hero{
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 50px 10%;
+            gap: 50px;
+        }
+
+        .hero-text{
+            flex: 1;
+        }
+
+        .hero-text h2{
+            font-size: 50px;
+            margin-bottom: 15px;
+            color: #679fb8;
+        }
+
+        .hero-text p{
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .hero-text button{
+            padding: 12px 25px;
+            border: none;
+            border-radius: 30px;
+            background: #0f3148;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .hero-text button:hover{
+            background: #2181e0;
+            transform: scale(1.05);
+        }
+
+        .hero-image{
+            flex: 1;
+            text-align: center;
+        }
+
+        .hero-image img{
+            width: 320px;
+            height: 320px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 8px solid #1479b3;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        /* SECTION */
+
+        section{
+            padding: 80px 10%;
+        }
+
+        .title{
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .title h2{
+            font-size: 35px;
+            color: #053157;
+        }
+
+        /* ABOUT */
+
+        .about{
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .about p{
+            line-height: 1.9;
+            font-size: 17px;
+            text-align: center;
+        }
+
+        /* SKILLS */
+
+        .skills-container{
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+            gap: 20px;
+        }
+
+        .skill-box{
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .skill-box:hover{
+            transform: translateY(-10px);
+        }
+
+        .skill-box h3{
+            color: #1b97c4;
+            margin-bottom: 10px;
+        }
+
+        /* HOBI */
+
+        .hobi{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .hobi-card{
+            background: white;
+            width: 220px;
+            padding: 25px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .hobi-card:hover{
+            transform: scale(1.05);
+        }
+
+        /* CONTACT */
+
+        .contact-box{
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .contact-box p{
+            margin: 10px 0;
+            font-size: 18px;
+        }
+
+        /* FOOTER */
+
+        footer{
+            background: #5278ae;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* ANIMASI */
+
+        .hidden{
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1s;
+        }
+
+        .show{
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width: 768px){
+
+            header{
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .hero{
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .hero-text h2{
+                font-size: 38px;
+            }
+
+            .hero-image img{
+                width: 250px;
+                height: 250px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>Risma Ernanda</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#skills">Skill</a></li>
+                <li><a href="#hobi">Hobi</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-text hidden">
+
+            <h2>Halo, Saya Risma </h2>
+
+            <p>
+                Mahasiswa Informatika yang sedang belajar
+                Web Development, Pemrograman, dan Teknologi Digital.
+            </p>
+
+            <button onclick="showMessage()">
+                Klik Saya
+            </button>
+
+        </div>
+
+        <div class="hero-image hidden">
+
+            <img src="profile.jpg.jpg">
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about">
+
+        <div class="title hidden">
+            <h2>Tentang Saya</h2>
+        </div>
+
+        <div class="about hidden">
+
+            <p>
+                Saya adalah mahasiswa Informatika yang memiliki minat
+                dalam pengembangan website, desain antarmuka,
+                dan pemrograman dasar. Saya suka belajar hal baru
+                dan terus mengembangkan kemampuan di bidang teknologi.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+        <div class="title hidden">
+            <h2>Skill</h2>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-box hidden">
+                <h3>HTML</h3>
+                <p>Membuat struktur website modern.</p>
+            </div>
+
+            <div class="skill-box hidden">
+                <h3>CSS</h3>
+                <p>Mendesain tampilan website menarik.</p>
+            </div>
+
+            <div class="skill-box hidden">
+                <h3>JavaScript</h3>
+                <p>Membuat website lebih interaktif.</p>
+            </div>
+
+            <div class="skill-box hidden">
+                <h3>C++</h3>
+                <p>Belajar logika dan algoritma.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- HOBI -->
+
+    <section id="hobi">
+
+        <div class="title hidden">
+            <h2>Hobi</h2>
+        </div>
+
+        <div class="hobi">
+
+            <div class="hobi-card hidden">
+                <h3>Olahraga</h3>
+            </div>
+
+            <div class="hobi-card hidden">
+                <h3>mendengarkan musik</h3>
+            </div>
+
+            <div class="hobi-card hidden">
+                <h3>belanja</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <div class="title hidden">
+            <h2>Kontak</h2>
+        </div>
+
+        <div class="contact-box hidden">
+
+            <p>Email : rismaernanda55@gmail.com</p>
+
+            <p>Instagram : @rismaaaeeeee_</p>
+
+            <p>WhatsApp : 085664331052</p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Portofolio Risma Ernanda</p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function showMessage(){
+            alert("Terima kasih sudah mengunjungi portofolio saya :)");
+        }
+
+        // ANIMASI SCROLL
+
+        const hiddenElements = document.querySelectorAll('.hidden');
+
+        window.addEventListener('scroll', () => {
+
+            hiddenElements.forEach(el => {
+
+                const elementTop = el.getBoundingClientRect().top;
+
+                if(elementTop < window.innerHeight - 100){
+                    el.classList.add('show');
+                }
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>
